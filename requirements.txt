@@ -1,0 +1,10 @@
+streamlit
+rapidfuzz
+requests
+numpy
+pandas
+kloppy
+pytest>=7.0.0
+matplotlib
+plotly
+mplsoccer
